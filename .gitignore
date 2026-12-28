@@ -1,0 +1,5 @@
+/target
+/Test-Files
+/Vortex-Setup/vortex.exe
+/Vortex-Setup/ffmpeg.exe
+*.log
